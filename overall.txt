@@ -1,1 +1,3 @@
 Rust practice, use cases for all kind.
+- iterator
+-lifetime and traits
